@@ -18,7 +18,7 @@
 - 🔭 Currently working on **Sign Language Detection using AI/ML**
 - 🌱 Learning **Data Structures & Algorithms** and improving on LeetCode
 - 💬 Ask me about **Python, Java, C++**
-- 🧩 13 LeetCode problems solved and counting!
+- 🧩 30 LeetCode problems solved and counting!
 - ⚡ I enjoy turning complex problems into simple, elegant solutions
 
 ---
